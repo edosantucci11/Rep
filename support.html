@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Rep – Supporto</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <style>
+    :root { --bg: #0b0b0b; --fg: #eee; --mute: #9a9a9a; --acc: #d4ff3a; --card: #161616; }
+    @media (prefers-color-scheme: light) { :root { --bg: #fff; --fg: #111; --mute: #555; --acc: #4a6b00; --card: #f2f2f2; } }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, system-ui, sans-serif; }
+    main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+    h1 { font-size: 2rem; margin: 0 0 4px; } h1 span { color: var(--acc); }
+    h2 { font-size: 1.15rem; margin: 28px 0 6px; }
+    details { background: var(--card); border-radius: 12px; padding: 12px 14px; margin: 8px 0; }
+    summary { cursor: pointer; font-weight: 600; }
+    .mute { color: var(--mute); font-size: .9rem; }
+    hr { border: 0; border-top: 1px solid #8884; margin: 40px 0; }
+    a { color: var(--acc); }
+  </style>
+</head>
+<body>
+<main>
+  <h1><span>Rep</span> – Supporto</h1>
+  <p class="mute">Diario di allenamento per iPhone e Apple Watch</p>
+
+  <h2>Contatti</h2>
+  <p>Per problemi, domande o idee apri una segnalazione su <a href="https://github.com/edosantucci11/Rep/issues">GitHub</a>. Rispondo il prima possibile.</p>
+
+  <h2>Domande frequenti</h2>
+  <details><summary>Come sincronizzo i dati tra iPhone e iPad?</summary>
+    <p>In Altro › Profilo tocca <b>Accedi con Apple</b>: schede e allenamenti si salvano da soli nel tuo iCloud privato e li ritrovi su ogni dispositivo con lo stesso ID Apple.</p></details>
+  <details><summary>Il battito o le calorie non compaiono</summary>
+    <p>Controlla in Altro › Salute e Apple Watch che Salute sia <b>Collegata</b>. Se non lo è: app Salute › Profilo › App › Rep e attiva i permessi. Con l'Apple Watch apri Rep sull'orologio all'inizio dell'allenamento.</p></details>
+  <details><summary>L'app per Apple Watch non si vede</summary>
+    <p>Sull'iPhone apri l'app Watch › Le mie app e installa Rep. L'orologio deve essere abbinato a questo iPhone.</p></details>
+  <details><summary>Come salvo o sposto i miei dati?</summary>
+    <p>Rep fa un backup automatico dopo ogni allenamento in File › Sul mio iPhone › Rep › Backup (ultimi 14 giorni). Da Altro puoi anche esportare tutto in JSON o CSV e importarlo di nuovo.</p></details>
+  <details><summary>Come elimino il mio account?</summary>
+    <p>Altro › Profilo › <b>Elimina account</b>: i dati su iCloud vengono cancellati e tutti i dispositivi escono dall'account. Per scollegare anche l'ID Apple: Impostazioni › [il tuo nome] › Accedi con Apple › Rep › Smetti di usare l'ID Apple.</p></details>
+  <details><summary>Privacy</summary>
+    <p>Rep non ha pubblicità né tracciamento e non manda i tuoi dati a server propri. Leggi l'<a href="privacy.html">informativa sulla privacy</a>.</p></details>
+
+  <hr>
+
+  <h1><span>Rep</span> – Support</h1>
+  <p><b>Contact:</b> for problems, questions or ideas open an issue on <a href="https://github.com/edosantucci11/Rep/issues">GitHub</a>.</p>
+  <p><b>Sync:</b> More › Profile › Sign in with Apple saves routines and workouts to your private iCloud.<br>
+  <b>Heart rate:</b> check that Health is Connected in More › Health and Apple Watch (Health app › Profile › Apps › Rep).<br>
+  <b>Apple Watch:</b> install Rep from the Watch app › My Apps.<br>
+  <b>Your data:</b> an automatic backup after every workout is in Files › On My iPhone › Rep › Backup (last 14 days); you can also export JSON or CSV from More.<br>
+  <b>Delete account:</b> More › Profile › Delete account erases your iCloud data and signs out every device.<br>
+  <b>Privacy:</b> no ads, no tracking, no Rep servers — see the <a href="privacy.html">privacy policy</a>.</p>
+</main>
+</body>
+</html>
